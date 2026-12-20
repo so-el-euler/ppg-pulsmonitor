@@ -2,7 +2,7 @@
 
 Ein selbst gebauter optischer Pulsmonitor: Eine grüne LED durchleuchtet den Finger, eine Fotodiode misst die Lichtschwankungen durch den Herzschlag. Ein Verstärker aus Operationsverstärkern bereitet das Signal auf, ein TI-Mikrocontroller digitalisiert es, und MATLAB und Python berechnen daraus Herzfrequenz und Herzratenvariabilität (HRV). Ein KI-Agent fasst jede Messung in einem verständlichen Bericht zusammen.
 
-> **Status:** in Arbeit (Woche 0: Setup)
+> **Status:** in Arbeit (Woche 0: Setup), geplante Fertigstellung: 31.01.2027
 
 
 ## Messkette
@@ -51,10 +51,10 @@ Für den Bericht-Agenten `.env.example` nach `.env` kopieren und den eigenen Ant
 ## Fahrplan
 
 - [x] Woche 0: Setup (Werkzeuge, Repo)
-- [ ] Woche 1: Messkette, Verstärker, Rohdaten
-- [ ] Woche 2: Signalverarbeitung in MATLAB
-- [ ] Woche 3: Python-Version, Live-Anzeige, Validierung (Bland-Altman)
-- [ ] Woche 4: Bericht-Agent, Dokumentation, Demo
+- [ ] Woche 1: Messkette, Verstärker, Rohdaten (bis 10.01.2027)
+- [ ] Woche 2: Signalverarbeitung in MATLAB (bis 17.01.2027)
+- [ ] Woche 3: Python-Version, Live-Anzeige, Validierung (Bland-Altman) (bis 24.01.2027)
+- [ ] Woche 4: Bericht-Agent, Dokumentation, Demo (bis 31.01.2027)
 
 ## Lizenz
 
