@@ -44,6 +44,8 @@ mindesthoehe = std(gefiltert);
 [hoehe, zeit] = findpeaks(gefiltert, t, "MinPeakDistance", abstand, "MinPeakProminence", mindesthoehe);
 rr = diff(zeit);
 hf = 60/ median(rr)
+sdnn = std(rr) * 1000
+rmssd = sqrt(mean(diff(rr).^2)) * 1000
 
 %% Schläge anzeigen
 figure
@@ -56,3 +58,7 @@ xlabel("Zeit in s")
 ylabel("ADC-Wert")
 title("Herzfrequenz: " + round(hf) + " bpm")
 grid on
+
+%% Abbildung speichern
+theme(gcf, "light")
+exportgraphics(gcf, "docs/figures/puls_ldr.png", "Resolution", 200)
